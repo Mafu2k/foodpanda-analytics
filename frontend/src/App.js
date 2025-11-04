@@ -1,6 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import './App.css';
 
+const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:5000';
+
 function App() {
   const [stats, setStats] = useState(null);
   const [activeTab, setActiveTab] = useState('zamowienia');
@@ -14,7 +16,6 @@ function App() {
   const [data, setData] = useState({});
   const [loading, setLoading] = useState(false);
 
-  const API_URL = 'http://localhost:5000';
 
   useEffect(() => {
     fetchStats();
