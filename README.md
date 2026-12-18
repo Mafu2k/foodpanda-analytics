@@ -1,6 +1,6 @@
 # FoodPanda Analytics
 
-Dashboard do analizy zamówień z bazy w stylu FoodPandy. Backend we Flasku wystawia kilkanaście
+Dashboard do analizy zamówień z bazy wzorowanej na serwisie FoodPanda. Backend we Flasku wystawia kilkanaście
 endpointów z gotowymi zestawieniami SQL, a frontend w Reakcie pokazuje je w zakładkach:
 zamówienia, klienci, restauracje, dostawy, oceny i program lojalnościowy.
 
@@ -31,8 +31,8 @@ python app.py              # http://127.0.0.1:5000
 ```
 
 Połączenie z bazą ustawia się zmiennymi `DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD`
-i `DB_NAME`. Bez nich backend łączy się z `root@localhost/foodpanda_db` bez hasła, czyli
-tak jak w domyślnym XAMPP-ie. Tryb debug włącza `FLASK_DEBUG=1`.
+i `DB_NAME`. Bez nich backend łączy się z `root@localhost/foodpanda_db` bez hasła, co odpowiada
+domyślnej konfiguracji XAMPP. Tryb debug włącza `FLASK_DEBUG=1`.
 
 Frontend:
 
